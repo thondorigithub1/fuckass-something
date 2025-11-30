@@ -1,0 +1,38 @@
+.bg-light-blue {
+    background-color: #3FA7D6; 
+}
+
+.btn-light-blue {
+    background-color: #3FA7D6;
+    border-color: #3FA7D6;
+    color: white;
+}
+
+.btn-light-blue:hover {
+    background-color: #66c7f4;
+    border-color: #66c7f4;
+    color: white;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9;
+}
+.calculator-card {
+    max-width: 650px;
+    margin: 40px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.result-box {
+    background-color: #c9eeff;
+    padding: 1rem;
+    border-radius: 5px;
+}
+.gwa-box {
+    background-color: #c9eeff;
+    padding: 1rem;
+    margin-top: 1rem;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}

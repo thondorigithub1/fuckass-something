@@ -1,0 +1,14 @@
+.bg-light-blue {
+    background-color: #3FA7D6; 
+}
+
+.btn-light-blue {
+    background-color: #3FA7D6;
+    border-color: #3FA7D6;
+    color: white;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f9f9f9;
+}

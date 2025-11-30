@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="calculator.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.11.2/core.css" />
+    <script type="module" src="https://pyscript.net/releases/2025.11.2/core.js"></script>
+    <title>Diliman Global University - Grade Calculator</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-light-blue shadow">
+        <div class="container">
+            <span class="navbar-brand fs-4 fw-bold">
+                DG University
+            </span>
+            <div class="ms-auto">
+                <a href="index.html" class="text-white me-3 small">Home</a>
+                <a href="calculator.html" class="text-white me-3 small">Grade Calculator</a>
+                <a href="clubs.html" class="text-white me-3 small">Clubs</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <div class="card calculator-card">
+            <div class="card-body">
+                <h1 class="card-title text-center fs-3 fw-bold mb-4">
+                    Student Grade Calculator
+                </h1>
+                
+                <div class="row mb-3">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <label for="firstname" class="form-label small fw-semibold">First Name</label>
+                        <input type="text" class="form-control" id="firstname" placeholder="Enter first name">
+                    </div>
+                    <div class="col-md-6">
+                        <label for="lastname" class="form-label small fw-semibold">Last Name</label>
+                        <input type="text" class="form-control" id="lastname" placeholder="Enter last name">
+                    </div>
+                </div>
+
+                <h5 class="fs-6 fw-semibold mt-4 mb-3">Enter your grades:</h5>
+
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-text small bg-light-blue text-white">Science</span>
+                            <input type="number" class="form-control" id="science" placeholder="Grade">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-text small bg-light-blue text-white">Math</span>
+                            <input type="number" class="form-control" id="math" placeholder="Grade">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-text small bg-light-blue text-white">English</span>
+                            <input type="number" class="form-control" id="english" placeholder="Grade">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-text small bg-light-blue text-white">Filipino</span>
+                            <input type="number" class="form-control" id="filipino" placeholder="Grade">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-text small bg-light-blue text-white">ICT</span>
+                            <input type="number" class="form-control" id="ict" placeholder="Grade">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="input-group">
+                            <span class="input-group-text small bg-light-blue text-white">PE</span>
+                            <input type="number" class="form-control" id="pe" placeholder="Grade">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="d-grid mt-4">
+                    <button id="calc-btn" class="btn btn-light-blue btn-lg fw-bold" py-click="final_results">
+                        Calculate GWA
+                    </button>
+                </div>
+
+                <div class="mt-4">
+                    <div class="result-box" id="name">
+                    </div>
+                    <div class="result-box mt-3" id="grades">
+                    </div>
+                    <div class="gwa-box text-center" id="gwa">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <py-script src="calculator.py"></py-script>
+
+</body>
+</html>
